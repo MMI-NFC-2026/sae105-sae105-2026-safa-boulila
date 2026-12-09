@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marque-page</title>
+    <meta name="description" content="Marque-page est un site web qui vous permet de sauvegarder vos liens préférés et de les organiser facilement.">
+
+    <link rel="icon" href="assets/icons/book-open.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/book-open-96x96.svg" type="image/svg+xml" sizes="96x96">
+    <link rel="apple-touch-icon" href="assets/icons/book-open-96x96.svg" sizes="96x96">
+    <link rel="manifest" href="assets/icons/book-open.webmanifest">
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__logo" href="index.html">
+        <img class="site-header__logo-image" src="assets/icons/book-open.svg" alt="Marque-page" width="25" height="25">
+      </a>
+       <span>Marque page </span>
+      <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
+      <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+        <span class="site-header__menu-icon" aria-hidden="true">
+          <span class="site-header__menu-bar"></span>
+          <span class="site-header__menu-bar"></span>
+          <span class="site-header__menu-bar"></span>
+        </span>
+      </button>
+
+      <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
+        <ul class="site-header__menu-list">
+          <li><a class="site-header__menu-link" href="index.html">Accueil</a></li>
+          <li><a class="site-header__menu-link" href="rencontre.html">Les rencontres</a></li>
+          <li><a class="site-header__menu-link" href="la-librairie.html">La librairie</a></li>
+          <li><a class="site-header__menu-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>  
+    <main>
+        <h2>RENCONTRE</h2>
+        <h1>Les rencontres de l’hiver</h1>
+     <h1>R</h1>
+   <p>encontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
+   <p class="field">
+            <label for="contact-name">Type</label>
+            <input id="contact-name" name="Enter you username" type="text" autocomplete="name" required>
+          </p>
+          <p class="field">
+            <label for="contact-email">Mois</label>
+            <input id="contact-email" name="Enter your email" type="email" autocomplete="email" required>
+          </p>
+          <button class="button button--filter" type="submit">filter</button>
