@@ -3,13 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Marque-page</title>
-    <meta name="description" content="Marque-page est un site web qui vous permet de sauvegarder vos liens préférés et de les organiser facilement.">
+    <title>La librairie — Marque-Page</title>
+    <meta name="description" content="Découvrez l’histoire, l’équipe et les coups de cœur de la librairie indépendante Marque-Page à Montbéliard.">
 
     <link rel="icon" href="assets/icons/book-open.svg" type="image/svg+xml">
-    <link rel="icon" href="assets/icons/book-open-96x96.svg" type="image/svg+xml" sizes="96x96">
-    <link rel="apple-touch-icon" href="assets/icons/book-open-96x96.svg" sizes="96x96">
-    <link rel="manifest" href="assets/icons/book-open.webmanifest">
 
     <link rel="stylesheet" href="css/style.css">
   </head>
@@ -18,9 +15,9 @@
       <a class="site-header__logo" href="index.html">
         <img class="site-header__logo-image" src="assets/icons/book-open.svg" alt="Marque-page" width="25" height="25">
       </a>
-       <span>Marque page </span>
-      <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
-      <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      <span>Marque-Page</span>
+      <button class="site-header__menu-button" type="button" aria-label="Ouvrir le menu principal" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="" width="24" height="24">
         <span class="site-header__menu-icon" aria-hidden="true">
           <span class="site-header__menu-bar"></span>
           <span class="site-header__menu-bar"></span>
@@ -28,7 +25,7 @@
         </span>
       </button>
 
-      <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
+      <nav class="site-header__menu" id="menu" popover aria-label="Navigation principale">
         <ul class="site-header__menu-list">
           <li><a class="site-header__menu-link" href="index.html">Accueil</a></li>
           <li><a class="site-header__menu-link" href="rencontre.html">Les rencontres</a></li>
@@ -36,73 +33,112 @@
           <li><a class="site-header__menu-link" href="contact.html">Contact</a></li>
         </ul>
       </nav>
-    </header> 
-    <main>
+    </header>
+    <main class="librairie-page">
+      <nav class="librairie-page__breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">La librairie</li>
+        </ol>
+      </nav>
+
+      <header class="librairie-page__header">
         <h1>La librairie</h1>
-     <h1>M</h1>
-   <p>arque-Page a ouvert en 2018 dans une ancienne mercerie du centre-ville. Trois libraires, 12 000 livres, et une conviction : une librairie est un lieu où l’on reste.</p>
-   <img class="content-image" src="assets/img/librairie/vido-169-1-min-30.avif" alt="La librairie Marque-Page">
-   <h4>Notre histoire</h4>
-   <p>Quand la mercerie de Mme Goux a fermé, après cinquante ans, ses tiroirs en bois sont restés. Ils rangent aujourd’hui les livres de poche, et les enfants y cherchent encore des boutons oubliés.</p>
-   <p>Le café est arrivé deux ans plus tard, pour que les lecteurs puissent rester. Depuis, la librairie accueille plus de soixante rencontres par an et trois clubs de lecture, dont un réservé aux adolescents.</p>
-   <h2>« Un libraire, ce n’est pas quelqu’un qui vend des livres. C’est quelqu’un qui vous en fait lire un que vous n’auriez jamais ouvert. »</h2>
-   <p>— Lucie Ferrand, libraire et fondatrice</p>
-   <h2>L’équipe</h2>
-  <h4>Lucie Ferrand</h4>
-  <p>Libraire, fondatrice</p>
-  <h4>Malik Diop</h4>
-  <p>Libraire, rayon polar et bande dessinée</p>
-  <h4>Emma Grandjean</h4>
-  <p>Libraire jeunesse</p>
-   <section class="staff-picks" aria-labelledby="staff-picks-title">
-     <h2 id="staff-picks-title">Nos coups de cœur de janvier</h2>
-     <ul class="staff-picks__list">
-       <li class="staff-picks__item">
-         <p class="staff-picks__book"><strong>Le Silence des forges</strong>, <span>de Claire Aubry.</span></p>
-         <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
-         <blockquote>« Trois générations d’ouvriers à Audincourt, et un roman qu’on ne lâche plus. »</blockquote>
-         <p class="staff-picks__author">L’avis de Lucie</p>
-       </li>
-       <li class="staff-picks__item">
-         <p class="staff-picks__book"><strong>Nuit blanche à Belfort</strong>, <span>de Rémi Saunier.</span></p>
-         <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
-         <blockquote>« Un polar sec et efficace, qui se lit d’une traite. »</blockquote>
-         <p class="staff-picks__author">L’avis de Malik</p>
-       </li>
-       <li class="staff-picks__item">
-         <p class="staff-picks__book"><strong>Le Renard qui comptait les étoiles</strong>, <span>d’Anna Pelletier.</span></p>
-         <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
-         <blockquote>« Un album à lire à voix haute, dès 4 ans. »</blockquote>
-         <p class="staff-picks__author">L’avis d’Emma</p>
-       </li>
-     </ul>
-   </section>
-   <h2>Nos partenaires</h2>
-   <p class="librairie__partners"><img src="assets/icons/image 2.svg" alt="Nos partenaires">
-   <img src="assets/icons/image 4.svg" alt="Nos partenaires"></p>
-   <p class="librairie__partners"><img src="assets/icons/image 5.svg" alt="Nos partenaires">
-   <img src="assets/icons/image 3.svg" alt="Nos partenaires"></p>
+        <p class="librairie-page__intro"><span class="lettrine">M</span>arque-Page a ouvert en 2018 dans une ancienne mercerie du centre-ville. Trois libraires, 12 000 livres, et une conviction : une librairie est un lieu où l’on reste.</p>
+      </header>
+
+      <figure class="marque-page-video">
+        <video controls preload="metadata" playsinline>
+          <source src="assets/vidéos/4865382-uhd_4096_2160_25fps.mp4" type="video/mp4">
+        </video>
+        <figcaption>Rencontre avec une autrice </figcaption>
+      </figure>
+
+      <section class="librairie-story" aria-labelledby="librairie-story-title">
+        <h2 id="librairie-story-title">Notre histoire</h2>
+        <p>Quand la mercerie de Mme Goux a fermé, après cinquante ans, ses tiroirs en bois sont restés. Ils rangent aujourd’hui les livres de poche, et les enfants y cherchent encore des boutons oubliés.</p>
+        <p>Le café est arrivé deux ans plus tard, pour que les lecteurs puissent rester. Depuis, la librairie accueille plus de soixante rencontres par an et trois clubs de lecture, dont un réservé aux adolescents.</p>
+      </section>
+
+      <section class="librairie-quote" aria-label="Une citation de Lucie Ferrand">
+        <blockquote class="testimonial">« Un libraire, ce n’est pas quelqu’un qui vend des livres. C’est quelqu’un qui vous en fait lire un que vous n’auriez jamais ouvert. »</blockquote>
+        <p class="testimonial-author">— Lucie Ferrand, libraire et fondatrice</p>
+      </section>
+
+      <section class="librairie-team" aria-labelledby="librairie-team-title">
+        <h2 id="librairie-team-title">L’équipe</h2>
+        <ul class="librairie-team__list">
+          <li>
+            <h3>Lucie Ferrand</h3>
+            <p>Libraire, fondatrice</p>
+          </li>
+          <li>
+            <h3>Malik Diop</h3>
+            <p>Libraire, rayon polar et bande dessinée</p>
+          </li>
+          <li>
+            <h3>Emma Grandjean</h3>
+            <p>Libraire jeunesse</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="staff-picks" aria-labelledby="staff-picks-title">
+        <h2 id="staff-picks-title">Nos coups de cœur de janvier</h2>
+        <ul class="staff-picks__list">
+          <li class="staff-picks__item">
+            <p class="staff-picks__book"><strong>Le Silence des forges</strong>, <span>de Claire Aubry.</span></p>
+            <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
+            <blockquote>« Trois générations d’ouvriers à Audincourt, et un roman qu’on ne lâche plus. »</blockquote>
+            <p class="staff-picks__author">L’avis de Lucie</p>
+          </li>
+          <li class="staff-picks__item">
+            <p class="staff-picks__book"><strong>Nuit blanche à Belfort</strong>, <span>de Rémi Saunier.</span></p>
+            <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
+            <blockquote>« Un polar sec et efficace, qui se lit d’une traite. »</blockquote>
+            <p class="staff-picks__author">L’avis de Malik</p>
+          </li>
+          <li class="staff-picks__item">
+            <p class="staff-picks__book"><strong>Le Renard qui comptait les étoiles</strong>, <span>d’Anna Pelletier.</span></p>
+            <p class="staff-picks__stars" aria-label="5 étoiles sur 5">★★★★★</p>
+            <blockquote>« Un album à lire à voix haute, dès 4 ans. »</blockquote>
+            <p class="staff-picks__author">L’avis d’Emma</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="librairie-partners" aria-labelledby="librairie-partners-title">
+        <h2 id="librairie-partners-title">Nos partenaires</h2>
+        <ul class="librairie__partners">
+          <li><img src="assets/icons/image 2.svg" alt="Logo de Torréfaction du Faubourg"></li>
+          <li><img src="assets/icons/image 4.svg" alt="Logo des Éditions du Pont-Levis"></li>
+          <li><img src="assets/icons/image 5.svg" alt="Logo du Festival Les Mots de l’Hiver"></li>
+          <li><img src="assets/icons/image 3.svg" alt="Logo d’Imprimerie Lambert"></li>
+        </ul>
+      </section>
     </main>
-     <footer class="site-footer">
-     <a href="index.html">
-       <img src="assets/icons/book-open.svg" alt="Marque-Page — home page" width="25" height="25">
-     </a>
-     <span>Marque-Page</span>
-     <p>Librairie indépendante et café</p>
-     <p>21 rue des Tilleuls, 25200 Montbéliard</p>
-     <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
-     <img src="assets/icons/mail.svg" alt="Email" width="15" height="15"><span class="tag"> lire@librairie-marquepage.fr</span></p>
-     <img src="assets/icons/phone.svg" alt="Téléphone" width="15" height="15"><span class="tag"> 03 81 99 88 88</span></p>
-       <p>
-           <p><a href="rencontres.html">Les rencontres</a></p>
-           <p><a href="librairie.html">La librairie</a></p>
-           <p><a href="contact.html">Contact</a></p>
-           <p><a href="mentions-légales.html">Mentions légales</a></p>
-       </p>
-     <p class="copyright"><small>© 2027 Marque-Page.</small></p>
+    <footer class="site-footer site-footer--home">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html">
+          <img src="assets/icons/book-open.svg" alt="" width="25" height="25">
+        </a>
+        <span class="site-footer__brand-name">Marque-Page</span>
+      </div>
+      <p class="site-footer__tagline">Librairie indépendante et café</p>
+      <p class="site-footer__address">21 rue des Tilleuls, 25200 Montbéliard</p>
+      <p class="site-footer__hours">du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      <div class="site-footer__contacts">
+        <p><img src="assets/icons/mail.svg" alt=""><span>lire@librairie-marquepage.fr</span></p>
+        <p><img src="assets/icons/phone.svg" alt=""><span>03 53 01 00 88</span></p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Liens de pied de page">
+        <a href="rencontre.html">Les rencontres</a>
+        <a href="la-librairie.html" aria-current="page">La librairie</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-légales.html">Mentions légales</a>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Marque-Page.</small></p>
     </footer>
   </body>
 </html>
-    </body>
-   
 

@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Marque-page</title>
-    <meta name="description" content="Marque-page est un site web qui vous permet de sauvegarder vos liens préférés et de les organiser facilement.">
+    <title>Marque-Page — Librairie indépendante et café</title>
+    <meta name="description" content="Découvrez la librairie-café Marque-Page, ses rencontres littéraires et son club de lecture à Montbéliard.">
 
     <link rel="icon" href="assets/icons/book-open.svg" type="image/svg+xml">
     <link rel="icon" href="assets/icons/book-open-96x96.svg" type="image/svg+xml" sizes="96x96">
@@ -18,7 +18,7 @@
       <a class="site-header__logo" href="index.html">
         <img class="site-header__logo-image" src="assets/icons/book-open.svg" alt="Marque-page" width="25" height="25">
       </a>
-       <span>Marque page </span>
+       <span>Marque-Page</span>
       <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
       <img src="assets/icons/menu.svg" alt="" width="24" height="24">
         <span class="site-header__menu-icon" aria-hidden="true">
@@ -38,70 +38,82 @@
       </nav>
     </header>   
     <main>
-        <section class="hero">
-        <p class="sur-titre">Librairie-café</p>
+      <section class="hero">
+        <p class="hero__eyebrow etiquette">Librairie-café</p>
         <h1>Un livre, un café, et quelqu’un pour en parler.</h1>
-        <p class="hero__intro"><span class="lettrine">U</span>
-            ne librairie indépendante de 12 000 livres, un comptoir où l’on
-            sert le meilleur chocolat chaud de la ville, et chaque semaine une
-            rencontre, un club de lecture ou une lecture pour les enfants.
-        </p>
-   
-        <a href="rencontre.html" class="btn">
-            Voir les rencontres →
-        </a>
+        <p class="hero__intro"><span class="lettrine">U</span>ne librairie indépendante de 12 000 livres, un comptoir où l’on sert le meilleur chocolat chaud de la ville, et chaque semaine une rencontre, un club de lecture ou une lecture pour les enfants.</p>
+        <a href="rencontre.html" class="btn">Voir les rencontres</a>
+        <img src="medias/accroche.jpg" alt="L’intérieur chaleureux de la librairie, avec ses étagères et une tasse de café">
+      </section>
 
-  <img src ="assets/img/accueil/accueil.avif" alt="Librairie-café" width="100%" height="auto">
-   </section>
+      <section class="rencontres" aria-labelledby="prochaines-rencontres">
+        <h2 id="prochaines-rencontres">Les prochaines rencontres</h2>
+        <p>Entrée libre dans la limite des places. Pour les rencontres d’auteurs, réservez : la salle est petite et se remplit vite.</p>
+        <div class="rencontres__carousel-controls" role="group" aria-label="Commandes du carrousel" hidden>
+          <button class="rencontres__carousel-button" type="button" aria-label="Rencontre précédente" aria-controls="prochaines-rencontres-carrousel" data-carousel-prev>
+            <img src="assets/icons/arrow-right.svg" alt="">
+          </button>
+          <button class="rencontres__carousel-button" type="button" aria-label="Rencontre suivante" aria-controls="prochaines-rencontres-carrousel" data-carousel-next>
+            <img src="assets/icons/arrow-right.svg" alt="">
+          </button>
+        </div>
+        <div class="rencontres__grid rencontres__grid--carousel" id="prochaines-rencontres-carrousel" role="region" aria-roledescription="carrousel" aria-label="Prochaines rencontres" tabindex="0">
+          <article class="rencontres__card" aria-roledescription="diapositive" aria-label="Rencontre avec Hélène Varenne">
+            <a href="rencontre-helene-varenne.html"><img src="medias/item-1-rencontre-avec-helene-varenne.jpg" alt="Des romans neufs empilés sur une table"></a>
+            <p class="etiquette">RENCONTRE</p>
+            <h3><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
+            <p class="rencontres__meta"><img src="assets/icons/calendar.svg" alt=""><time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
+            <p class="rencontres__meta"><img src="assets/icons/users.svg" alt=""><span>Sur réservation · 40 places</span></p>
+          </article>
 
-   <section class="rencontres">
-    <h2>les prochaines rencontres</h2>
-    <p>Entrée libre dans la limite des places. Pour les rencontres d’auteurs, réservez : la salle est petite et se remplit vite.</p>
-    <ul>
-    
-    <p><a href="rencontre-helene-varenne.html"><img src="assets/img/accueil/accueil-1.avif" alt="Rencontre"></a></p>
-    <p><h4>RENCONTRE</h4></p>
-    <p><h3>Rencontre avec Hélène Varenne</h3></p>
-    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Ven.9 janv. 19h</time></span></p>
-    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Sur réservation. 40 places</span></P>
-</ul>
-<ul>
-    <p><a href="club-premiers-romans.html"><img src="assets/img/accueil/accueil-2.avif" alt="Rencontre"></a></p>
-    <p><h4>CLUB DE LECTURE</h4></p>
-    <p><h3>Club de lecture : premiers romans</h3></p>
-    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Mar.12 janv. 18h30</time></span></p>
-    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Entrée libre. 15 places</span></P>
-</ul>
-<ul>
-    <p><img src="assets/img/accueil/accueil-3.avif" alt="Rencontre"></p>
-    <p><h4>LECTURE JEUNESSE</h4></p>
-    <p><h3>Contes au coin du feu</h3></p>
-    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Mer.13 janv. 15h</time></span></p>
-    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Dès 4 ans. gratuit</span></P>
-</ul>
-    <button>Tout le programme de l'hiver
-        <img src="assets/icons/arrow-right.svg" alt="Voir toutes les rencontres" width="24" height="24">
-    </button>
-    <h1>Venir à une rencontre</h1>
-   <h1>1</h1>
-    <h4>Vous réservez</h4>
-    <p>Par le formulaire, par téléphone ou au comptoir. C’est gratuit.</p>
-    <h1>2</h1>
-    <h4>Vous arrivez un peu avant</h4>
-    <p>Le café est servi dès 18 h 30. Les places ne sont pas numérotées.</p>
-    <h1>3</h1>
-    <h4>Vous rencontrez l’auteur</h4>
-    <p>Une heure d’échange, puis les dédicaces. Le livre est en vente sur place.</p>
-  <div class="testimonial-card">
-    <h2 class="testimonial">« Je suis venue pour un café. Je suis repartie avec trois romans et une place au club de lecture. Ça fait quatre ans. »</h2>
-    <p class="testimonial-author">Danielle, lectrice fidèle</p>
-  </div>
-<h1 class="club-cta__title">Le club de lecture vous attend</h1>
-<p class="club-cta__text">Deux mardis par mois, une quinzaine de lecteurs parlent d’un livre choisi ensemble. Pas besoin de l’avoir aimé : il faut juste l’avoir lu. Gratuit, sans engagement.</p>
-<button>Reserver une place
-    <img src="assets/icons/arrow-right.svg" alt="Reserver une place" width="24" height="24">
-</button>
-</main>
+          <article class="rencontres__card" aria-roledescription="diapositive" aria-label="Club de lecture : premiers romans">
+            <a href="club-premiers-romans.html"><img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Des lecteurs réunis autour d’un livre ouvert"></a>
+            <p class="etiquette">CLUB DE LECTURE</p>
+            <h3><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
+            <p class="rencontres__meta"><img src="assets/icons/calendar.svg" alt=""><time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time></p>
+            <p class="rencontres__meta"><img src="assets/icons/users.svg" alt=""><span>Entrée libre · 15 places</span></p>
+          </article>
+
+          <article class="rencontres__card" aria-roledescription="diapositive" aria-label="Contes au coin du feu">
+            <img src="medias/item-3-contes-au-coin-du-feu.jpg" alt="Un enfant lit un livre illustré">
+            <p class="etiquette">LECTURE JEUNESSE</p>
+            <h3>Contes au coin du feu</h3>
+            <p class="rencontres__meta"><img src="assets/icons/calendar.svg" alt=""><time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time></p>
+            <p class="rencontres__meta"><img src="assets/icons/users.svg" alt=""><span>Dès 4 ans · gratuit</span></p>
+          </article>
+        </div>
+        <a class="rencontres__all" href="rencontre.html">Tout le programme de l’hiver<img src="assets/icons/arrow-right.svg" alt=""></a>
+      </section>
+
+      <section class="rencontre-steps" aria-labelledby="venir-rencontre">
+        <h2 id="venir-rencontre">Venir à une rencontre</h2>
+        <ol>
+          <li>
+            <span class="rencontre-steps__number" aria-hidden="true">1</span>
+            <div><h3>Vous réservez</h3><p>Par le formulaire, par téléphone ou au comptoir. C’est gratuit.</p></div>
+          </li>
+          <li>
+            <span class="rencontre-steps__number" aria-hidden="true">2</span>
+            <div><h3>Vous arrivez un peu avant</h3><p>Le café est servi dès 18 h 30. Les places ne sont pas numérotées.</p></div>
+          </li>
+          <li>
+            <span class="rencontre-steps__number" aria-hidden="true">3</span>
+            <div><h3>Vous rencontrez l’auteur</h3><p>Une heure d’échange, puis les dédicaces. Le livre est en vente sur place.</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <figure class="testimonial-card">
+        <blockquote class="testimonial">« Je suis venue pour un café. Je suis repartie avec trois romans et une place au club de lecture. Ça fait quatre ans. »</blockquote>
+        <figcaption class="testimonial-author">Danielle, lectrice fidèle</figcaption>
+      </figure>
+
+      <section class="club-cta" aria-labelledby="club-cta-title">
+        <h2 id="club-cta-title" class="club-cta__title">Le club de lecture vous attend</h2>
+        <p class="club-cta__text">Deux mardis par mois, une quinzaine de lecteurs parlent d’un livre choisi ensemble. Pas besoin de l’avoir aimé : il faut juste l’avoir lu. Gratuit, sans engagement.</p>
+        <a class="btn" href="contact.html">Réserver une place</a>
+      </section>
+    </main>
     <footer class="site-footer site-footer--home">
      <div class="site-footer__brand">
        <a class="site-footer__logo" href="index.html">
@@ -114,7 +126,7 @@
      <p class="site-footer__hours">du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
      <div class="site-footer__contacts">
        <p><img src="assets/icons/mail.svg" alt=""><span>lire@librairie-marquepage.fr</span></p>
-       <p><img src="assets/icons/phone.svg" alt=""><span>03 81 99 88 88</span></p>
+       <p><img src="assets/icons/phone.svg" alt=""><span>03 53 01 00 88</span></p>
      </div>
      <nav class="site-footer__nav" aria-label="Liens de pied de page">
        <a href="rencontre.html">Les rencontres</a>
@@ -124,7 +136,7 @@
      </nav>
      <p class="site-footer__copyright"><small>© 2027 Marque-Page.</small></p>
     </footer>
+    <script src="js/carousel.js" defer></script>
   </body>
 </html>
-    </body>
    

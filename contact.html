@@ -3,24 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Marque-page</title>
-    <meta name="description" content="Marque-page est un site web qui vous permet de sauvegarder vos liens préférés et de les organiser facilement.">
+    <title>Contact — Marque-Page</title>
+    <meta name="description" content="Contactez la librairie-café Marque-Page ou retrouvez-nous à Montbéliard.">
 
     <link rel="icon" href="assets/icons/book-open.svg" type="image/svg+xml">
-    <link rel="icon" href="assets/icons/book-open-96x96.svg" type="image/svg+xml" sizes="96x96">
-    <link rel="apple-touch-icon" href="assets/icons/book-open-96x96.svg" sizes="96x96">
-    <link rel="manifest" href="assets/icons/book-open.webmanifest">
 
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
     <header class="site-header">
       <a class="site-header__logo" href="index.html">
-        <img class="site-header__logo-image" src="assets/icons/book-open.svg" alt="Marque-page" width="25" height="25">
+        <img class="site-header__logo-image" src="assets/icons/book-open.svg" alt="Marque-Page" width="25" height="25">
       </a>
-       <span>Marque page </span>
-      <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
-      <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      <span>Marque-Page</span>
+      <button class="site-header__menu-button" type="button" aria-label="Ouvrir le menu principal" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="" width="24" height="24">
         <span class="site-header__menu-icon" aria-hidden="true">
           <span class="site-header__menu-bar"></span>
           <span class="site-header__menu-bar"></span>
@@ -28,7 +25,7 @@
         </span>
       </button>
 
-      <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
+      <nav class="site-header__menu" id="menu" popover aria-label="Navigation principale">
         <ul class="site-header__menu-list">
           <li><a class="site-header__menu-link" href="index.html">Accueil</a></li>
           <li><a class="site-header__menu-link" href="rencontre.html">Les rencontres</a></li>
@@ -36,67 +33,111 @@
           <li><a class="site-header__menu-link" href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
-    </header>  
-    <main>
-         <h1>Contact</h1>
-     <h1>U</h1>
-   <p>n livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
-   <form class="contact-form">
+    </header>
 
-    <label for="nom">Nom</label>
-    <p><input type="text" id="nom" name="nom"></p>
+    <main class="contact-page">
+      <nav class="contact-page__breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li aria-current="page">Contact</li>
+        </ol>
+      </nav>
 
-    <label for="courriel">Courriel</label>
-    <p><input type="email" id="courriel" name="courriel">
-    <p class="info">Pour vous répondre — jamais transmis.</p>
+      <header class="contact-page__header">
+        <h1>Contact</h1>
+        <p class="contact-page__intro"><span class="lettrine">U</span>n livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+      </header>
 
-    <label for="telephone">Téléphone (facultatif)</label>
-    <p><input type="tel" id="telephone" name="telephone"></p>
+      <div class="contact-page__layout">
+        <form class="contact-form" aria-label="Formulaire de contact">
+          <div class="contact-form__field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" autocomplete="name">
+          </div>
 
-    <p><label for="objet">Objet </label>
-   <p><input type="text" id="objet" name="objet">
-    <p class="info">
-        Réserver une rencontre · Commander un livre · Club de lecture · Autre
-    </p>
+          <div class="contact-form__field">
+            <label for="courriel">Courriel</label>
+            <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="courriel-aide">
+            <p class="contact-form__hint" id="courriel-aide">Pour vous répondre — jamais transmis.</p>
+          </div>
 
-    <label for="message">Message</label>
-    <p><textarea id="message" name="message"></textarea>
+          <div class="contact-form__field">
+            <label for="telephone">Téléphone (facultatif)</label>
+            <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+          </div>
 
-    <div class="checkbox">
-        <p><input type="checkbox" id="accord" name="accord">
-        <label for="accord">
-            J’accepte que mes données servent uniquement à traiter ma demande.
-        </label></p>
-    </div>
+          <div class="contact-form__field">
+            <label for="objet">Objet</label>
+            <select id="objet" name="objet">
+              <option value="">Choisir un objet</option>
+              <option value="rencontre">Réserver une rencontre</option>
+              <option value="commande">Commander un livre</option>
+              <option value="club">Club de lecture</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
 
-    <button type="submit">Envoyer le message</button>
+          <div class="contact-form__field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6"></textarea>
+          </div>
 
-</form>
-<h2>Nous trouver</h2>
-<p><img src="assets/icons/map-pin.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"> 21 rue des Tilleuls, 25200 Montbéliard</span></p>
-<P><img src="assets/icons/clock.svg" alt="Participants" width="15" height="15"><span class="tag"> du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</span></P>
-<P><img src="assets/icons/mail.svg" alt="Participants" width="15" height="15"><span class="tag"> lire@librairie-marquepage.fr </span></P>
-<P><img src="assets/icons/phone.svg" alt="Participants" width="15" height="15"><span class="tag"> 03 53 01 00 88 </span></P>
-<img class="content-image content-image--map" src="assets/img/plan/image-1.avif" alt="Plan d'accès à la librairie" width="600" height="400">
-   </main>
-    <footer class="site-footer">
-     <a href="index.html">
-       <img src="assets/icons/book-open.svg" alt="Marque-Page — home page" width="25" height="25">
-     </a>
-     <span>Marque-Page</span>
-     <p>Librairie indépendante et café</p>
-     <p>21 rue des Tilleuls, 25200 Montbéliard</p>
-     <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
-     <img src="assets/icons/mail.svg" alt="Email" width="15" height="15"><span class="tag"> lire@librairie-marquepage.fr</span></p>
-     <img src="assets/icons/phone.svg" alt="Téléphone" width="15" height="15"><span class="tag"> 03 81 99 88 88</span></p>
-       <p>
-           <p><a href="rencontres.html">Les rencontres</a></p>
-           <p><a href="librairie.html">La librairie</a></p>
-           <p><a href="contact.html">Contact</a></p>
-           <p><a href="mentions-légales.html">Mentions légales</a></p>
-       </p>
-     <p class="copyright"><small>© 2027 Marque-Page.</small></p>
+          <div class="contact-form__checkbox">
+            <input type="checkbox" id="accord" name="accord">
+            <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+          </div>
+
+          <button type="submit">Envoyer le message</button>
+        </form>
+
+        <section class="contact-info" aria-labelledby="contact-info-title">
+          <h2 id="contact-info-title">Nous trouver</h2>
+          <ul class="contact-info__list">
+            <li>
+              <img src="assets/icons/map-pin.svg" alt="" width="18" height="18">
+              <address>21 rue des Tilleuls, 25200 Montbéliard</address>
+            </li>
+            <li>
+              <img src="assets/icons/clock.svg" alt="" width="18" height="18">
+              <span>Du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</span>
+            </li>
+            <li>
+              <img src="assets/icons/mail.svg" alt="" width="18" height="18">
+              <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>
+            </li>
+            <li>
+              <img src="assets/icons/phone.svg" alt="" width="18" height="18">
+              <a href="tel:+33353010088">03 53 01 00 88</a>
+            </li>
+          </ul>
+          <figure class="contact-info__map">
+            <img src="assets/img/plan/image-1.avif" alt="Plan d’accès à la librairie" width="600" height="400">
+          </figure>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer site-footer--home">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html">
+          <img src="assets/icons/book-open.svg" alt="" width="25" height="25">
+        </a>
+        <span class="site-footer__brand-name">Marque-Page</span>
+      </div>
+      <p class="site-footer__tagline">Librairie indépendante et café</p>
+      <p class="site-footer__address">21 rue des Tilleuls, 25200 Montbéliard</p>
+      <p class="site-footer__hours">du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      <div class="site-footer__contacts">
+        <p><img src="assets/icons/mail.svg" alt=""><span>lire@librairie-marquepage.fr</span></p>
+        <p><img src="assets/icons/phone.svg" alt=""><span>03 53 01 00 88</span></p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Liens de pied de page">
+        <a href="rencontre.html">Les rencontres</a>
+        <a href="la-librairie.html">La librairie</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="mentions-légales.html">Mentions légales</a>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Marque-Page.</small></p>
     </footer>
   </body>
 </html>
-    
