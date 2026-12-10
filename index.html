@@ -30,7 +30,7 @@
 
       <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
         <ul class="site-header__menu-list">
-          <li><a class="site-header__menu-link" href="index.html">Accueil</a></li>
+          <li><a class="site-header__menu-link" href="index.html" aria-current="page">Accueil</a></li>
           <li><a class="site-header__menu-link" href="rencontre.html">Les rencontres</a></li>
           <li><a class="site-header__menu-link" href="la-librairie.html">La librairie</a></li>
           <li><a class="site-header__menu-link" href="contact.html">Contact</a></li>
@@ -38,16 +38,24 @@
       </nav>
     </header>   
     <main>
-        <h2>Librairie-café</h2>
-        <p>Un livre, un café, et quelqu’un pour en parler.</p>
-     <h1>U</h1>
-   <p>ne librairie indépendante de 12 000 livres, un comptoir où l’on sert le meilleur chocolat chaud de la ville, et chaque semaine une rencontre, un club de lecture ou une lecture pour les enfants.</p>
-    <button>Voir les rencontres
-        <img src="assets/icons/arrow-right.svg" alt="Voir les rencontres" width="24" height="24">
-    </button>
+        <section class="hero">
+        <p class="sur-titre">Librairie-café</p>
+        <h1>Un livre, un café, et quelqu’un pour en parler.</h1>
+        <p class="hero__intro"><span class="lettrine">U</span>
+            ne librairie indépendante de 12 000 livres, un comptoir où l’on
+            sert le meilleur chocolat chaud de la ville, et chaque semaine une
+            rencontre, un club de lecture ou une lecture pour les enfants.
+        </p>
+   
+        <a href="rencontre.html" class="btn">
+            Voir les rencontres →
+        </a>
 
-    <img src ="assets/img/accueil/accueil.avif" alt="Librairie-café">
-    <h1>les prochaines rencontres</h1>
+  <img src ="assets/img/accueil/accueil.avif" alt="Librairie-café" width="100%" height="auto">
+   </section>
+
+   <section class="rencontres">
+    <h2>les prochaines rencontres</h2>
     <p>Entrée libre dans la limite des places. Pour les rencontres d’auteurs, réservez : la salle est petite et se remplit vite.</p>
     <ul>
     
@@ -84,31 +92,37 @@
     <h1>3</h1>
     <h4>Vous rencontrez l’auteur</h4>
     <p>Une heure d’échange, puis les dédicaces. Le livre est en vente sur place.</p>
-  <h2> « Je suis venue pour un café. Je suis repartie avec trois romans et une place au club de lecture. Ça fait quatre ans. »</h2>
-<p>Danielle, lectrice fidèle</p>
-<h1>Le club de lecture vous attend</h1>
-<p></p>Deux mardis par mois, une quinzaine de lecteurs parlent d’un livre choisi ensemble. Pas besoin de l’avoir aimé : il faut juste l’avoir lu. Gratuit, sans engagement.</p>
+  <div class="testimonial-card">
+    <h2 class="testimonial">« Je suis venue pour un café. Je suis repartie avec trois romans et une place au club de lecture. Ça fait quatre ans. »</h2>
+    <p class="testimonial-author">Danielle, lectrice fidèle</p>
+  </div>
+<h1 class="club-cta__title">Le club de lecture vous attend</h1>
+<p class="club-cta__text">Deux mardis par mois, une quinzaine de lecteurs parlent d’un livre choisi ensemble. Pas besoin de l’avoir aimé : il faut juste l’avoir lu. Gratuit, sans engagement.</p>
 <button>Reserver une place
     <img src="assets/icons/arrow-right.svg" alt="Reserver une place" width="24" height="24">
 </button>
 </main>
-   <footer class="site-footer">
-      <a href="index.html">
-        <img src="assets/icons/book-open.svg" alt="Marque-Page — home page" width="25" height="25">
-      </a>
-      <span>Marque-Page</span>
-      <p>Librairie indépendante et café</p>
-      <p>21 rue des Tilleuls, 25200 Montbéliard</p>
-      <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
-      <img src="assets/icons/mail.svg" alt="Email" width="15" height="15"><span class="tag"> lire@librairie-marquepage.fr</span></p>
-      <img src="assets/icons/phone.svg" alt="Téléphone" width="15" height="15"><span class="tag"> 03 81 99 88 88</span></p>
-        <p>
-            <p><a href="rencontres.html">Les rencontres</a></p>
-            <p><a href="librairie.html">La librairie</a></p>
-            <p><a href="contact.html">Contact</a></p>
-            <p><a href="mentions-legales.html">Mentions légales</a></p>
-        </p>
-      <p class="copyright"><small>© 2027 Marque-Page.</small></p>
+    <footer class="site-footer site-footer--home">
+     <div class="site-footer__brand">
+       <a class="site-footer__logo" href="index.html">
+         <img src="assets/icons/book-open.svg" alt="" width="25" height="25">
+       </a>
+       <span class="site-footer__brand-name">Marque-Page</span>
+     </div>
+     <p class="site-footer__tagline">Librairie indépendante et café</p>
+     <p class="site-footer__address">21 rue des Tilleuls, 25200 Montbéliard</p>
+     <p class="site-footer__hours">du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+     <div class="site-footer__contacts">
+       <p><img src="assets/icons/mail.svg" alt=""><span>lire@librairie-marquepage.fr</span></p>
+       <p><img src="assets/icons/phone.svg" alt=""><span>03 81 99 88 88</span></p>
+     </div>
+     <nav class="site-footer__nav" aria-label="Liens de pied de page">
+       <a href="rencontre.html">Les rencontres</a>
+       <a href="la-librairie.html">La librairie</a>
+       <a href="contact.html">Contact</a>
+       <a href="mentions-légales.html">Mentions légales</a>
+     </nav>
+     <p class="site-footer__copyright"><small>© 2027 Marque-Page.</small></p>
     </footer>
   </body>
 </html>

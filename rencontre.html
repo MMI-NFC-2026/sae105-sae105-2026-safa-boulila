@@ -31,7 +31,7 @@
       <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
         <ul class="site-header__menu-list">
           <li><a class="site-header__menu-link" href="index.html">Accueil</a></li>
-          <li><a class="site-header__menu-link" href="rencontre.html">Les rencontres</a></li>
+          <li><a class="site-header__menu-link" href="rencontre.html" aria-current="page">Les rencontres</a></li>
           <li><a class="site-header__menu-link" href="la-librairie.html">La librairie</a></li>
           <li><a class="site-header__menu-link" href="contact.html">Contact</a></li>
         </ul>
@@ -42,12 +42,80 @@
         <h1>Les rencontres de l’hiver</h1>
      <h1>R</h1>
    <p>encontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
-   <p class="field">
-            <label for="contact-name">Type</label>
-            <input id="contact-name" name="Enter you username" type="text" autocomplete="name" required>
-          </p>
-          <p class="field">
-            <label for="contact-email">Mois</label>
-            <input id="contact-email" name="Enter your email" type="email" autocomplete="email" required>
-          </p>
-          <button class="button button--filter" type="submit">filter</button>
+  
+        <form>
+
+              <p><label for="type">
+                Type 
+            </label>
+
+            <select id="type" name="type">
+                <option value=""></option>
+                <option>Rencontre</option>
+                <option>Club de lecture</option>
+                <option>Lecture jeunesse</option>
+            </select></p>
+            <p>
+            <label for="mois">
+                Mois 
+            </label>
+
+            <select id="mois" name="mois">
+                <option value=""></option>
+                <option>Janvier</option>
+                <option>Février</option>
+                <option>Mars</option>
+            </select>
+            </p>
+
+            <button type="submit" class="btn-filtrer">
+                Filtrer
+            </button>
+        </form>
+            <h1>6 rendez-vous cet hiver</h1>
+             <ul>
+    
+    <p><a href="rencontre-helene-varenne.html"><img src="assets/img/accueil/accueil-1.avif" alt="Rencontre"></a></p>
+    <p><h4>RENCONTRE</h4></p>
+    <p><h3>Rencontre avec Hélène Varenne</h3></p>
+    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Ven.9 janv. 19h</time></span></p>
+    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Sur réservation. 40 places</span></P>
+</ul>
+<ul>
+    <p><a href="club-premiers-romans.html"><img src="assets/img/accueil/accueil-2.avif" alt="Rencontre"></a></p>
+    <p><h4>CLUB DE LECTURE</h4></p>
+    <p><h3>Club de lecture : premiers romans</h3></p>
+    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Mar.12 janv. 18h30</time></span></p>
+    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Entrée libre. 15 places</span></P>
+</ul>
+<ul>
+    <p><img src="assets/img/accueil/accueil-3.avif" alt="Rencontre"></p>
+    <p><h4>LECTURE JEUNESSE</h4></p>
+    <p><h3>Contes au coin du feu</h3></p>
+    <p><img src="assets/icons/calendar.svg" alt="Hélène Varenne" width="15" height="15"><span class="tag"><time datetime="01-09"> Mer.13 janv. 15h</time></span></p>
+    <P><img src="assets/icons/users.svg" alt="Participants" width="15" height="15"><span class="tag"> Dès 4 ans. gratuit</span></P>
+</ul>
+</main>
+   <footer class="site-footer">
+     <a href="index.html">
+       <img src="assets/icons/book-open.svg" alt="Marque-Page — home page" width="25" height="25">
+     </a>
+     <span>Marque-Page</span>
+     <p>Librairie indépendante et café</p>
+     <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+     <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+     <img src="assets/icons/mail.svg" alt="Email" width="15" height="15"><span class="tag"> lire@librairie-marquepage.fr</span></p>
+     <img src="assets/icons/phone.svg" alt="Téléphone" width="15" height="15"><span class="tag"> 03 81 99 88 88</span></p>
+       <p>
+           <p><a href="rencontres.html">Les rencontres</a></p>
+           <p><a href="librairie.html">La librairie</a></p>
+           <p><a href="contact.html">Contact</a></p>
+           <p><a href="mentions-légales.html">Mentions légales</a></p>
+       </p>
+     <p class="copyright"><small>© 2027 Marque-Page.</small></p>
+   </footer>
+  </body>
+</html>
+    </body>
+
+     
