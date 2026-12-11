@@ -1063,6 +1063,65 @@ main > img {
   object-fit: cover;
 }
 
+.photo-viewer__trigger {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: zoom-in;
+}
+
+.photo-viewer__trigger:hover {
+  border-color: transparent;
+  background: transparent;
+  color: inherit;
+}
+
+.photo-viewer {
+  width: min(94vw, 1100px);
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 16px;
+  border: 1px solid var(--line);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.photo-viewer::backdrop {
+  background: rgb(0 0 0 / 82%);
+}
+
+.photo-viewer__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.photo-viewer__toolbar [data-photo-close] {
+  order: -1;
+}
+
+.photo-viewer__figure {
+  margin: 0;
+}
+
+.photo-viewer__figure img {
+  width: 100%;
+  max-height: calc(100dvh - 128px);
+  object-fit: contain;
+}
+
+.photo-viewer__figure figcaption {
+  margin-top: 10px;
+  color: var(--white);
+  font-size: 14px;
+  text-align: center;
+}
+
 main > img + p {
   color: var(--muted);
   font-size: 13px;
